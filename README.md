@@ -1,15 +1,7 @@
-# TripOS Documentation
+Overview
 
-Official documentation for TripOS.
+Welcome to the official documentation repository for TripOS, a collaborative travel planning platform designed to help individuals and groups create, manage, and experience trips together.
 
-This repository contains
+This repository serves as the single source of truth for every product, engineering, and architectural decision made throughout the lifecycle of the project.
 
-• Product vision
-• Functional requirements
-• Non-functional requirements
-• System architecture
-• API documentation
-• Database design
-• Development roadmap
-• Sprint planning
-• Architecture Decision Records (ADR)
+TripOS is being developed as a long-term engineering project following industry software development practices, where documentation is treated as an essential part of the product rather than an afterthought.
